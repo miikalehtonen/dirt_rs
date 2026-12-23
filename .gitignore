@@ -1,0 +1,61 @@
+# Rust outputs and the optional project-local Rust toolchain
+target/
+.tools/
+**/.cargo/credentials
+**/.cargo/credentials.toml
+**/.cargo/registry/
+**/.cargo/git/
+**/.cargo/bin/
+*.rs.bk
+*.pdb
+*.ilk
+*.obj
+*.exe
+*.dll
+*.zip
+
+# Game worlds, backups and runtime diagnostics
+*.sav*
+*.tmp
+*.bak
+*.log
+*-error.txt
+/benchmark.txt
+/frames.csv
+
+# Local captures and test runs. Only the two documentation stills are tracked.
+/docs/*.txt
+/docs/*.csv
+/docs/*.png
+!/docs/Maa.png
+!/docs/Tela.png
+*.mp4
+*.webm
+*.pcm
+**/ajokoe/
+**/passes.csv
+**/track.csv
+**/lanes.csv
+**/diagnostics.txt
+**/summary.txt
+
+# Python, editor and machine state
+__pycache__/
+*.py[cod]
+.venv/
+.vscode/
+.idea/
+.vs/
+*.user
+.DS_Store
+Thumbs.db
+[Dd]esktop.ini
+
+# Local configuration and private keys
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12

@@ -1,0 +1,98 @@
+DIRT RS    |    Vapaa maansiirto    |    Windows x64
+
+Pura ZIP-paketti ja avaa dirt_rs.exe. Peli toimii ilman verkkoa. Tarvitset
+64-bittisen Windowsin sekä näytönohjaimen ajurin, joka tukee OpenGL 4.3:a
+ja OpenCL 1.2:ta. Ensimmäinen käynnistys voi kestää hetken.
+
+Aloitus
+
+Aloitat jalan. Kävele keltaisen kaivurin telan viereen ja paina F.
+Pääset samalla näppäimellä takaisin maahan. Puskukone on aluksi
+kaivurin takana. H näyttää kävellessä molempien koneiden suunnat
+ja etäisyydet. F valitsee lähimmän koneen enintään 4,4 metrin päästä.
+
+Paina F1, niin näet juuri käyttämäsi koneen ohjeet. Sulje ohje
+painamalla uudelleen F1. Voit kaivaa, ajaa ja kipata missä haluat.
+Tiet jatkuvat pihalta metsään ja haarautuvat matkan varrella.
+Koneet jäävät niille paikoille, joihin ne jätät.
+
+Ensimmäinen kauhallinen
+
+1. Aloitusasennossa laske puomia I-näppäimellä, kunnes hampaat
+   osuvat maahan. Näet osuman lähempää painamalla kerran C.
+2. Vedä vartta kohti konetta S-näppäimellä ja sulje kauhaa samalla
+   J-näppäimellä. Jos ote on liian syvä, kevennä nostamalla puomia.
+3. Nosta puomi K-näppäimellä. Käännä ylävaunua A- tai D-näppäimellä
+   paikkaan, johon haluat kasan. Avaa kauha L-näppäimellä.
+4. Siirry puskukoneeseen. Laske terä nuolella ylös, aja W-näppäimellä
+   kasaa vasten ja nosta terää vähitellen nuolella alas levittääksesi maan.
+
+Jalan
+
+W A S D       Kävele. Pidä Shift pohjassa juostaksesi.
+Hiiri         Katso ympärillesi. Voit käyttää myös nuolinäppäimiä.
+F             Nouse lähimpään koneeseen tai poistu koneesta.
+
+Kaivinkone
+
+Nuolet        Aja ja käänny teloilla.
+A / D         Käännä ylävaunua.
+W / S         Ojenna tai vedä kaivuvartta.
+K / I         Nosta tai laske puomia.
+J / L         Sulje tai avaa kauha.
+B / N         Kallista kauhaa sivusuunnassa.
+V             Pidä painettuna oikaistaksesi kallistuksen.
+X             Louhi kauhan kohdalta. Louhinnan väli on kolme sekuntia.
+
+Puskukone
+
+W / S         Aja eteen tai taakse.
+A / D         Käänny vasemmalle tai oikealle.
+Nuoli alas    Nosta terää.
+Nuoli ylös    Laske terää.
+Vasen / oikea Kallista terää.
+Q / E         Suuntaa terää sivulle.
+V             Pidä painettuna oikaistaksesi terän.
+N             Kytke kellunta päälle tai pois. Kelluva terä seuraa maata.
+
+Molemmat koneet kiihtyvät asteittain ja jarruttavat ennen suunnanvaihtoa.
+Sutiminen ja jyrkkä käännös kaivavat pehmeää maata telojen alta.
+Jos kone pysähtyy kuormaan, nosta terää hieman nuolella alas ja jatka
+ohuemmalla leikkauksella. Peruuttaessa terä myötää maan painetta.
+Voit kaataa puun ajamalla sitä vasten ja siirtää kaatunutta runkoa
+terällä enintään 12 metrin päähän puun alkuperäisestä paikasta.
+
+Näkymä ja ääni
+
+C             Vaihda ulko-, työlaite-, ylä- ja ohjaamonäkymän välillä.
+Home          Palauta oletusnäkymä.
+Hiiri         Käännä kameraa liikuttamalla hiirtä kaikissa näkymissä.
+Rulla         Lähennä tai loitonna. Myös plus ja miinus toimivat.
+O / P         Käännä kameraa koneessa.
+H             Näytä tai piilota suunnat, kauhan tiedot tai terän tiedot.
+F1            Avaa tai sulje ohje.
+F2            Kytke nelinkertainen reunanpehmennys päälle tai pois.
+F3            Näytä tai piilota kuvataajuus ja keskimääräinen ruutuaika.
+F4            Vaihda tekstikokoa.
+M             Mykistä tai palauta äänet.
+
+Tallennus
+
+F5            Tallenna maailma.
+Esc           Pysäytä tai jatka peliä. Tauko vapauttaa hiiren.
+Enter         Tallenna ja poistu taukonäkymästä.
+F9            Pyydä uutta maailmaa. Enter vahvistaa, Esc peruu.
+
+Peli tallentaa myös suljettaessa ja jatkaa seuraavalla käynnistyskerralla
+samasta paikasta. Tallennus on %LOCALAPPDATA%\Dirt RS\maailma.sav.
+Peli säilyttää maaston muutokset, molempien koneiden sijainnit ja asennot,
+kauhan kuorman ja sen jakautumisen sekä puiden kaatumisen ja siirtymät.
+Ilmassa oleva maa laskeutuu loppuun
+tallennusta varten tehdyssä kopiossa. Peliä jatkettaessa koneet ovat
+pysähdyksissä. Vanha tyomaa.sav jää ennalleen ja erilliseksi.
+
+Suorituskyvyn mittaaminen
+
+Avaa Mittaa.cmd kirjoituskelpoisessa pelikansiossa. Testi piirtää 1 800
+ruutua taustalla tarkkuudella 1920 × 1080. Se korvaa kansion tiedostot
+benchmark.txt ja frames.csv. Testi ei käytä omaa tallennustasi.
